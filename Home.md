@@ -34,3 +34,8 @@
          userId="root" password="`23456"/>
       
        5）输入maven命令mybatis-generator:generate运行生成相关代码
+
+
+# 3.实体类生成中文注释
+    如果实体类想要生成中文注释，则将maven仓库的mybatis-generator-core-1.3.6.jar，替换成本项目的mybatis-generator-core-1.3.6.jar	
+
