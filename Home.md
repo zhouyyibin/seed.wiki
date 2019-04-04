@@ -1,6 +1,6 @@
 # 1.简介
-    该项目主要基于spring-boot,mybait,generator技术，快速搭建后台项目工程。只要在数据库创建表，
-    就可以快速生成entity,dao,mapper等代码，不需要手动敲打。
+   该项目主要基于spring-boot,mybait,generator技术，快速搭建后台项目工程。只要在数据库创建表，
+   就可以快速生成entity,dao,mapper等代码，不需要手动敲打。
 
 # 2.使用
     1）在pom.xml文件配置mybatis-generator-config.xml文件位置（全路径）
@@ -37,5 +37,5 @@
 
 
 # 3.实体类生成中文注释
-    如果实体类想要生成中文注释，则将maven仓库的mybatis-generator-core-1.3.6.jar，替换成本项目的mybatis-generator-core-1.3.6.jar	
+   如果实体类想要生成中文注释，则将maven仓库的mybatis-generator-core-1.3.6.jar，替换成本项目的mybatis-generator-core-1.3.6.jar	
 
